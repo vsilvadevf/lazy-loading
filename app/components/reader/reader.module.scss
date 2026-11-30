@@ -1,0 +1,88 @@
+.reader {
+    display: flex;
+    width: 100%;
+    max-width: 1024px;
+    height: 100vh;
+    justify-self: center;
+    background: rgba(0, 0, 90, 0.3);
+    overflow: hidden;
+}
+
+.preview {
+    display: flex;
+    justify-content: center;
+    width: 20%;
+    background: rgba(0, 0, 0, 0.3);
+    overflow-y: auto;
+
+    .previewPageWrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+.previewPage {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 6px;
+    padding: 4px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    background: none;
+    color: white;
+    cursor: pointer;
+
+    &.active {
+        border-color: #4c9aff;
+    }
+
+    .page {
+        width: 100%;
+        aspect-ratio: 1 / 1.414;
+        background-color: white;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+    }
+}
+
+.pages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    padding: 30px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+
+    .page {
+        width: 100%;
+        aspect-ratio: 1 / 1.414;
+        background: white;
+        flex-shrink: 0;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+    }
+
+    .sentinel {
+        display: flex;
+        justify-content: center;
+        min-height: 40px;
+        color: white;
+        flex-shrink: 0;
+    }
+}
